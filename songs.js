@@ -9,7 +9,7 @@ const songData = [
     date: "2026-12-30",
     unit: "ゆめおいまちた",
     artist: "米津玄師",
-    singer: "夢追翔、町田ちま",
+    singer: "ゆめおいまちた(夢追翔、町田ちま)",
     video: "bS1Z3aTXICk"
   },
           {
