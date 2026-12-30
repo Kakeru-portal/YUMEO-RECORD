@@ -2,6 +2,16 @@
 // 楽曲データ
 // =========================
 const songData = [
+            {
+    title: "Pale Blue",
+    count: "2",
+    type: "cover",
+    date: "2026-12-30",
+    unit: "ゆめおいまちた",
+    artist: "米津玄師",
+    singer: "夢追翔、町田ちま",
+    video: "bS1Z3aTXICk"
+  },
           {
     title: "栞",
     count: "2",
